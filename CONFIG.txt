@@ -1,0 +1,294 @@
+# APPA AUTO - CONFIGURATION FILE
+# Edit this file to customize your website
+# This file helps you remember what needs to be updated
+
+================================================
+COMPANY INFORMATION (Update These)
+================================================
+
+Company Name: Appa Auto
+Owner Name: Muthuveeran K
+Native/Location: Virudhunagar
+Service: Travel Booking & Transport
+
+================================================
+CONTACT INFORMATION (Update With Your Details)
+================================================
+
+Phone Number: +91 93602 07535
+[UPDATED ✓]
+
+Email Address: info@appaauto.com
+[REPLACE WITH YOUR EMAIL]
+
+[UPDATED ✓]
+Location Link: https://maps.app.goo.gl/bwQmBxCTqqpSdLMR8
+[UPDATED ✓]
+[UPDATED ✓]
+
+Owner Name: Muthuveeran K
+[UPDATE IF DIFFERENT]
+
+Location: Virudhunagar
+[UPDATE IF DIFFERENT]
+
+================================================
+VEHICLE INFORMATION
+================================================
+
+4-WHEEL AUTO #1
+- Capacity: 4-5 Passengers
+- Features: Air Conditioned, Regular Maintenance
+- Image File: auto1.jpg
+
+4-WHEEL AUTO #2
+- Capacity: 4-5 Passengers
+- Features: Air Conditioned, Regular Maintenance
+- Image File: auto2.jpg
+
+4-WHEEL AUTO #3
+- Capacity: 4-5 Passengers
+- Features: Air Conditioned, Regular Maintenance
+- Image File: auto3.jpg
+
+SUMO
+- Capacity: 8-10 Passengers
+- Features: Spacious Interior, Perfect for Groups
+- Image File: sumo.jpg
+
+================================================
+IMAGE SETUP INSTRUCTIONS
+================================================
+
+1. Create folder: images (already created ✓)
+2. Add your photos to the "images" folder
+3. Use exact file names:
+   - auto1.jpg
+   - auto2.jpg
+   - auto3.jpg
+   - sumo.jpg
+
+4. Refresh browser to see photos
+
+================================================
+FILES IN YOUR WEBSITE FOLDER
+================================================
+
+✓ index.html - Main website file
+✓ styles.css - Design and colors
+✓ script.js - Interactive features
+✓ README.md - Complete documentation
+✓ QUICK_START.md - Quick setup guide
+✓ CONFIG.txt - This file (configuration)
+✓ images/ - Folder for vehicle photos
+  - auto1.jpg (to be added)
+  - auto2.jpg (to be added)
+  - auto3.jpg (to be added)
+  - sumo.jpg (to be added)
+
+================================================
+HOW TO UPDATE INFORMATION
+================================================
+
+OPTION 1: SIMPLE (Recommended for beginners)
+1. Right-click index.html
+2. Open with → Notepad
+3. Use Ctrl+F to find text
+4. Replace with your information
+5. Save (Ctrl+S)
+6. Refresh browser (F5)
+
+OPTION 2: FOR ADVANCED USERS
+- Edit HTML: index.html
+- Edit Colors: styles.css
+- Edit Behavior: script.js
+
+================================================
+KEY INFORMATION TO UPDATE
+================================================
+
+In index.html, find and replace:
+
+Search for: "+91-XXXXXXXXXX"
+Replace with: Your actual phone number
+
+Search for: "info@appaauto.com"
+Replace with: Your actual email
+
+Search for: "Muthuveeran K"
+Replace with: Owner's name (if different)
+
+Search for: "Virudhunagar"
+Replace with: Your location (if different)
+
+================================================
+COLOR CUSTOMIZATION
+================================================
+
+If you want to change website colors, edit styles.css:
+
+Primary Purple: #667eea
+Accent Orange: #f39c12
+Dark Blue (nav): #2c3e50
+Light Background: #f8f9fa
+Green (success): #27ae60
+
+Example to change:
+- Find: background-color: #667eea;
+- Replace with: background-color: #FF5733; (new color code)
+
+Free color picker: https://htmlcolorcodes.com/
+
+================================================
+WEBSITE SECTIONS (For Reference)
+================================================
+
+1. Navigation Bar - Menu at top
+2. Hero Section - Welcome message with company name
+3. About Section - Why choose Appa Auto
+4. Vehicles Section - All 4 vehicles with photos
+5. Booking Section - Booking form
+6. Location Section - Your location on map
+7. Contact Section - How to reach
+8. Footer - Company tagline
+
+================================================
+BOOKING FORM FIELDS
+================================================
+
+Required Fields (must be filled):
+✓ Your Name
+✓ Phone Number (10 digits)
+✓ From Location
+✓ To Location
+✓ Travel Date (future date only)
+✓ Vehicle Type (4-Wheel Auto or Sumo)
+✓ Number of Passengers
+✓ Preferred Time
+
+Optional Fields:
+- Special Requirements (textarea)
+
+================================================
+VALIDATION RULES
+================================================
+
+Phone Number: Must be exactly 10 digits
+Example: 9876543210 ✓
+Example: 98765 ✗ (too short)
+
+Travel Date: Must be today or in future
+Example: 2026-05-15 ✓
+Example: 2025-01-01 ✗ (past date)
+
+Passengers for 4-Wheel Auto: 1-5 people
+Passengers for Sumo: 1-10 people
+
+================================================
+HOW TO SHARE YOUR WEBSITE
+================================================
+
+LOCAL (Test on your computer):
+1. Open index.html in browser
+2. Test all features
+3. Ask friends to visit
+
+ONLINE (Share with everyone):
+Option A: Netlify (Free, easiest)
+- Go to netlify.com
+- Drag your folder
+- Get instant live link
+
+Option B: GitHub Pages (Free)
+- Create GitHub account
+- Upload files
+- Enable Pages in settings
+
+Option C: Web Hosting (Paid)
+- 000webhost, Hostinger, Bluehost, etc.
+
+================================================
+TROUBLESHOOTING CHECKLIST
+================================================
+
+Website not opening:
+☐ Check index.html is in main folder
+☐ Try double-clicking index.html
+☐ Try dragging index.html onto browser
+
+Images not showing:
+☐ Check images folder exists
+☐ Check file names: auto1.jpg, auto2.jpg, etc.
+☐ Refresh browser (Ctrl+F5)
+
+Booking form not working:
+☐ Check all required fields filled
+☐ Phone must be 10 digits
+☐ Date must be in future
+☐ Try different browser
+
+Colors look wrong:
+☐ Hard refresh: Ctrl+Shift+Delete (clear cache)
+☐ Try different browser
+☐ Check styles.css is in main folder
+
+================================================
+NEXT STEPS AFTER SETUP
+================================================
+
+Immediate (Today):
+□ Add vehicle photos
+□ Update phone number
+□ Test booking form
+
+Short Term (This Week):
+□ Share with friends/family
+□ Get feedback
+□ Test on mobile phone
+
+Long Term (This Month):
+□ Host online (Netlify/GitHub Pages)
+□ Share on social media
+□ Add more vehicle information
+□ Collect and respond to bookings
+
+================================================
+CONTACT & SUPPORT
+================================================
+
+Website Features:
+- Booking form saves data
+- Data stored in browser
+- Photos display automatically
+- Mobile friendly
+- 24/7 available
+
+For help:
+1. Check QUICK_START.md for common issues
+2. Check README.md for detailed info
+3. Check browser console (F12) for errors
+
+================================================
+NOTES
+================================================
+
+Date: Created May 1, 2026
+Company: Appa Auto
+Owner: Muthuveeran K
+Location: Virudhunagar
+Vehicles: 3 Four-wheel autos + 1 Sumo
+
+Updates made:
+✓ Website structure created
+✓ Booking system added
+✓ Responsive design
+✓ Mobile friendly
+✓ Vehicle gallery
+✓ Location information
+✓ Contact section
+
+Status: Ready to use!
+
+================================================
+
+Last updated: May 1, 2026

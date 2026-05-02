@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>அப்பா ஆட்டோ - பயண முன்பதிவு</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <h1>🚗 அப்பா ஆட்டோ</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">முகப்பு</a></li>
+                <li><a href="#vehicles">வாகனங்கள்</a></li>
+                <li><a href="#booking">முன்பதிவு</a></li>
+                <li><a href="#contact">தொடர்பு</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>அப்பா - உங்கள் பயணத்திற்கான சரியான தேர்வு</h1>
+            <p>பாதுகாப்பான, வசதியான மற்றும் மலிவான பயண சேவைகள்</p>
+            <p class="owner-info">உரிமையாளர்: முத்துவீரன் க| பகுதி: விருதுநகர்</p>
+            <button class="btn-primary" onclick="document.getElementById('booking').scrollIntoView({behavior: 'smooth'})">
+                இப்போது முன்பதிவு செய்யுங்கள்
+            </button>
+        </div>
+    </section>
+
+    <!-- Company Info Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>எங்களைப் பற்றி</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <i class="fas fa-bus"></i>
+                    <h3>தொழிலாதார சேவை</h3>
+                    <p>அனுபவம் வாய்ந்த ஓட்டுநர்கள் மற்றும் நன்கு பராமரிக்கப்பட்ட வாகனங்கள்</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-map-location-dot"></i>
+                    <h3>பகுதி நிபுணர்</h3>
+                    <p>விருதுநகரில் அமைந்துள்ளது, பகுதியை பெரும் ஆர்வத்துடன் சேவை செய்கிறது</p>
+                </div>
+                <div class="info-card">
+                    <i class="fas fa-shield"></i>
+                    <h3>பாதுகாப்பான பயணம்</h3>
+                    <p>உங்கள் பாதுகாப்பு எங்களின் முதல் முன்னுரிமை</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vehicles Section -->
+    <section id="vehicles" class="vehicles">
+        <div class="container">
+            <h2>எங்கள் வாகனங்கள்</h2>
+            <div class="vehicles-grid">
+                <!-- 4-Wheel Auto Cards -->
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img id="auto1-img" src="https://www.image2url.com/r2/default/images/1777689112621-08b46f0d-1054-41f6-a96f-471ab4bad6fa.jpeg" alt="4-சக்கர ஆட்டோ 1">
+                        <span class="vehicle-badge">4-சக்கர ஆட்டோ</span>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>4-சக்கர ஆட்டோ #1</h3>
+                        <p><i class="fas fa-users"></i> கொள்ளளவு: 60+ பயணிகள்</p>
+                        <p><i class="fas fa-check-circle"></i> பெரிய குழுக்களுக்கு ஏற்றது</p>
+                        <p><i class="fas fa-heart"></i> வசதியான குடும்ப பயணம்</p>
+                        
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img id="auto2-img" src="https://www.image2url.com/r2/default/images/1777689075400-a4f0466e-70ff-4e9e-8a79-ef53e6a381bb.jpeg" alt="4-சக்கர ஆட்டோ 2">
+                        <span class="vehicle-badge">4-சக்கர ஆட்டோ</span>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>4-சக்கர ஆட்டோ #2</h3>
+                        <p><i class="fas fa-users"></i> கொள்ளளவு: 60+ பயணிகள்</p>
+                        <p><i class="fas fa-check-circle"></i> பெரிய குழுக்களுக்கு ஏற்றது</p>
+                        <p><i class="fas fa-heart"></i> வசதியான குடும்ப பயணம்</p>
+                        
+                    </div>
+                </div>
+
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img id="auto3-img" src="https://www.image2url.com/r2/default/images/1777688996625-595e6ca6-fe4d-4c41-8d63-710dbc5e5dc3.jpeg" alt="4-சக்கர ஆட்டோ 3">
+                        <span class="vehicle-badge">4-சக்கர ஆட்டோ</span>
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>4-சக்கர ஆட்டோ #3</h3>
+                        <p><i class="fas fa-users"></i> கொள்ளளவு: 60+ பயணிகள்</p>
+                        <p><i class="fas fa-check-circle"></i> பெரிய குழுக்களுக்கு ஏற்றது</p>
+                        <p><i class="fas fa-heart"></i> வசதியான குடும்ப பயணம்</p>
+                    </div>
+                </div>
+
+                <!-- Sumo Card -->
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                            <img id="sumo-img" src="https://www.image2url.com/r2/default/images/1777647568997-3188a6b7-815d-45ab-8e82-4d27eda9dded.jpeg" alt="சுமோ">
+                            <span class="vehicle-badge special">சுமோ</span>
+                        </div>
+                    <div class="vehicle-info">
+                        <h3>சுமோ - பெரிய குழுவுக்கு</h3>
+                        <p><i class="fas fa-users"></i> கொள்ளளவு: 8-10 பயணிகள்</p>
+                        <p><i class="fas fa-check-circle"></i> விசாலமான உள்ளிறைப்பு</p>
+                        <p><i class="fas fa-heart"></i> குழுவுக்கு சிறந்தது</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking">
+        <div class="container">
+            <h2>உங்கள் பயணத்தை முன்பதிவு செய்யுங்கள்</h2>
+            <form class="booking-form" onsubmit="submitBooking(event)">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">உங்கள் பெயர் *</label>
+                        <input type="text" id="name" name="name" required placeholder="உங்களின் முழு பெயரை உள்ளிடவும்">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">தொலைபேசி எண் *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="உங்கள் தொலைபேசி எண்ணை உள்ளிடவும்">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="from">எங்கிருந்து *</label>
+                        <input type="text" id="from" name="from" required placeholder="தொடக்க இடம்">
+                    </div>
+                    <div class="form-group">
+                        <label for="to">எங்கு செல்ல விரும்புகிறீர்கள் *</label>
+                        <input type="text" id="to" name="to" required placeholder="இலக்கு இடம்">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">பயணத் திகதி *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="vehicle">வாகனத்தைத் தேர்ந்தெடுக்கவும் *</label>
+                        <select id="vehicle" name="vehicle" required>
+                            <option value="">வாகனத்தைத் தேர்ந்தெடுக்கவும்</option>
+                            <option value="4-wheel-auto">4-சக்கர ஆட்டோ (60+ பேர்)</option>
+                            <option value="sumo">சுமோ (8-10 பேர்)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="passengers">பயணிகளின் எண்ணிக்கை *</label>
+                        <input type="number" id="passengers" name="passengers" required min="1" placeholder="எத்தனை பேர்?">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">விரும்பிய நேரம் *</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                </div>
+
+                <div class="form-group full">
+                    <label for="message">சிறப்பு தேவைகள்</label>
+                    <textarea id="message" name="message" placeholder="ஏதேனும் சிறப்பு கோரிக்கைகள்? (விரும்பிய)" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">முன்பதிவை உறுதிப்படுத்தவும்</button>
+            </form>
+            <p class="form-note">Appa Auto will contact you shortly. Please share where you would like to go.</p>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <h2>எங்கள் இடம்</h2>
+            <div class="location-content">
+                <div class="location-info">
+                    <h3>அப்பா ஆட்டோ - விருதுநகர்</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> <strong>நகரம்:</strong> விருதுநகர் மாவட்டம் ,அருப்புக்கோட்டை தாலுகா ,பொய்யான்குளம் கிராமம் </p>
+                    <p><i class="fas fa-phone"></i> <strong>உரிமையாளர்:</strong> முத்துவீரன் க</p>
+                    <p><i class="fas fa-globe"></i> <strong>சேவை பகுதி:</strong> விருதுநகர் மற்றும் அனைத்து மாவட்டம் </p>
+                    <p><i class="fas fa-clock"></i> <strong>சேவை நேரம்:</strong> 24/7 கிடைக்கிறது</p>
+                </div>
+               
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>எங்களைத் தொடர்பு கொள்ளுங்கள்</h2>
+            <div class="contact-content">
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>எங்களை அழையுங்கள்</h3>
+                    <p>தொலைபேசி: <strong>+91 93602 07535</strong></p>
+                    <p>24/7 கிடைக்கிறது</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-envelope"></i>
+                    <h3>எங்களுக்கு மின்னஞ்சல் அனுப்புங்கள்</h3>
+                    <p>மின்னஞ்சல்: <strong>info@appaauto.com</strong></p>
+                    <p>நாம் விரைவாக பதிலளிக்கிறோம்</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>எங்களைப் பார்வையிடவும்</h3>
+                    <p>விருதுநகர்</p>
+                    <p>முத்துவீரன் கே (உரிமையாளர்)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 அப்பா- அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டுள்ளன | விருதுநகரின் நம்பகமான பயண கூட்டாளி</p>
+            <p>பாதுகாப்பான பயணம், எப்போதும்!</p>
+        </div>
+    </footer>
+
+    <!-- Image Upload Modal -->
+    <div id="imageModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeImageModal()">&times;</span>
+            <h2>வாகன படங்களை பதிவேற்றவும்</h2>
+            <div class="upload-form">
+                <div class="upload-group">
+                    <label>4-சக்கர ஆட்டோ 1:</label>
+                    <input type="file" id="auto1-upload" accept="image/*" onchange="uploadImage('auto1')">
+                </div>
+                <div class="upload-group">
+                    <label>4-சக்கர ஆட்டோ 2:</label>
+                    <input type="file" id="auto2-upload" accept="image/*" onchange="uploadImage('auto2')">
+                </div>
+                <div class="upload-group">
+                    <label>4-சக்கர ஆட்டோ 3:</label>
+                    <input type="file" id="auto3-upload" accept="image/*" onchange="uploadImage('auto3')">
+                </div>
+                <div class="upload-group">
+                    <label>சுமோ:</label>
+                    <input type="file" id="sumo-upload" accept="image/*" onchange="uploadImage('sumo')">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
